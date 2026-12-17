@@ -1,6 +1,6 @@
 ---
 title: "Tamagotchi"
-github: "your repo"
+github: "(https://github.com/ikota218-rgb/Tamagotchi.git)"
 description: "Describe your project in a short sentence!"
 created_at: "2026-03-20"
 ---
